@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "sources": {
     "douyin": {
       "faxuange_profile": "https://www.douyin.com/user/MS4wLjABAAAAVhSPpqPrGDxdz4eBuLlkAzrORIiS9mZFkaxARju-GvGBBvY5GSBLm1cH4Cwo92-1",
@@ -20,7 +20,7 @@
     "douyin": {
       "faxuange": {
         "followers": 184000,
-        "engagement": 3848000
+        "engagement": 3849000
       },
       "hejiashu": {
         "followers": 376000,
@@ -33,8 +33,8 @@
         "engagement": 1473000
       },
       "hejiashu": {
-        "followers": 290000,
-        "engagement": 3062000
+        "followers": 289000,
+        "engagement": 3063000
       },
       "jewelrybox": {
         "followers": 31000,
@@ -87,10 +87,10 @@
       },
       "item03": {
         "url": "https://www.douyin.com/note/7670451363546191754",
-        "likes": 389000,
-        "comments": 10000,
-        "favorites": 33000,
-        "shares": 267000,
+        "likes": 340000,
+        "comments": 2191,
+        "favorites": 46000,
+        "shares": 71000,
         "label": "还能遇见你"
       }
     },
@@ -108,7 +108,7 @@
         "url": "https://weibo.com/8348577978/5326791868944100",
         "likes": 21341,
         "comments": 3087,
-        "reposts": 4667,
+        "reposts": 4666,
         "label": "法嘉现实向背景短片"
       },
       "item03": {
@@ -126,8 +126,8 @@
   "summary": {
     "representativeDouyinLikes": 800000,
     "brandCooperations": 3,
-    "artistFollowers3Platforms": 1124000,
-    "artistDouyinTotalLikes": 11569000
+    "artistFollowers3Platforms": 1123000,
+    "artistDouyinTotalLikes": 11570000
   },
-  "last_attempt": "2026-11-29T13:27:08+00:00"
+  "last_attempt": "2026-11-30T15:30:27+00:00"
 }
