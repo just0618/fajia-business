@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "sources": {
     "douyin": {
       "faxuange_profile": "https://www.douyin.com/user/MS4wLjABAAAAVhSPpqPrGDxdz4eBuLlkAzrORIiS9mZFkaxARju-GvGBBvY5GSBLm1cH4Cwo92-1",
@@ -19,7 +19,7 @@
   "platforms": {
     "douyin": {
       "faxuange": {
-        "followers": 178000,
+        "followers": 177000,
         "engagement": 3858000
       },
       "hejiashu": {
@@ -30,11 +30,11 @@
     "weibo": {
       "faxuange": {
         "followers": 199000,
-        "engagement": 1478000
+        "engagement": 1477000
       },
       "hejiashu": {
         "followers": 289000,
-        "engagement": 3064000
+        "engagement": 3065000
       },
       "jewelrybox": {
         "followers": 31000,
@@ -71,26 +71,26 @@
     "douyin": {
       "item01": {
         "url": "https://www.douyin.com/video/7664238615464070510",
-        "likes": 500000,
-        "comments": 12000,
-        "favorites": 22000,
-        "shares": 52000,
+        "likes": 412000,
+        "comments": 1679,
+        "favorites": 95000,
+        "shares": 29000,
         "label": "好难教的徒儿"
       },
       "item02": {
         "url": "https://www.douyin.com/video/7651140292226052590",
         "likes": 271000,
-        "comments": 6474,
+        "comments": 6472,
         "favorites": 13000,
         "shares": 34000,
         "label": "#欧巴"
       },
       "item03": {
         "url": "https://www.douyin.com/note/7670451363546191754",
-        "likes": 57000,
-        "comments": 176,
-        "favorites": 11000,
-        "shares": 6301,
+        "likes": 10000,
+        "comments": 138,
+        "favorites": 3063,
+        "shares": 638,
         "label": "还能遇见你"
       }
     },
@@ -98,7 +98,7 @@
       "item01": {
         "status_id": "5300746098835869",
         "url": "https://weibo.com/1118449424/5300746098835869",
-        "likes": 11568,
+        "likes": 11569,
         "comments": 1241,
         "reposts": 2897,
         "label": "喜欢你"
@@ -106,9 +106,9 @@
       "item02": {
         "status_id": "5326791868944100",
         "url": "https://weibo.com/8348577978/5326791868944100",
-        "likes": 21334,
+        "likes": 21336,
         "comments": 3087,
-        "reposts": 4661,
+        "reposts": 4656,
         "label": "法嘉现实向背景短片"
       },
       "item03": {
@@ -117,17 +117,17 @@
         "url": "https://weibo.com/8348577978/5330103329363208",
         "likes": 21303,
         "comments": 3153,
-        "reposts": 3589,
+        "reposts": 3588,
         "label": "后来我们有了夏天🍃🧩",
         "status_id": "5330103329363208"
       }
     }
   },
   "summary": {
-    "representativeDouyinLikes": 800000,
+    "representativeDouyinLikes": 690000,
     "brandCooperations": 3,
-    "artistFollowers3Platforms": 1113000,
+    "artistFollowers3Platforms": 1112000,
     "artistDouyinTotalLikes": 11581000
   },
-  "last_attempt": "2026-12-07T15:24:05+00:00"
+  "last_attempt": "2026-12-08T15:34:53+00:00"
 }
