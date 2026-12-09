@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "sources": {
     "douyin": {
       "faxuange_profile": "https://www.douyin.com/user/MS4wLjABAAAAVhSPpqPrGDxdz4eBuLlkAzrORIiS9mZFkaxARju-GvGBBvY5GSBLm1cH4Cwo92-1",
@@ -23,7 +23,7 @@
         "engagement": 3858000
       },
       "hejiashu": {
-        "followers": 373000,
+        "followers": 372000,
         "engagement": 7723000
       }
     },
@@ -71,10 +71,10 @@
     "douyin": {
       "item01": {
         "url": "https://www.douyin.com/video/7664238615464070510",
-        "likes": 412000,
-        "comments": 1679,
-        "favorites": 95000,
-        "shares": 29000,
+        "likes": 500000,
+        "comments": 12000,
+        "favorites": 22000,
+        "shares": 52000,
         "label": "好难教的徒儿"
       },
       "item02": {
@@ -87,10 +87,10 @@
       },
       "item03": {
         "url": "https://www.douyin.com/note/7670451363546191754",
-        "likes": 10000,
-        "comments": 138,
-        "favorites": 3063,
-        "shares": 638,
+        "likes": 1150,
+        "comments": 63,
+        "favorites": 535,
+        "shares": 9,
         "label": "还能遇见你"
       }
     },
@@ -106,9 +106,9 @@
       "item02": {
         "status_id": "5326791868944100",
         "url": "https://weibo.com/8348577978/5326791868944100",
-        "likes": 21336,
+        "likes": 21334,
         "comments": 3087,
-        "reposts": 4656,
+        "reposts": 4655,
         "label": "法嘉现实向背景短片"
       },
       "item03": {
@@ -117,17 +117,17 @@
         "url": "https://weibo.com/8348577978/5330103329363208",
         "likes": 21303,
         "comments": 3153,
-        "reposts": 3588,
+        "reposts": 3587,
         "label": "后来我们有了夏天🍃🧩",
         "status_id": "5330103329363208"
       }
     }
   },
   "summary": {
-    "representativeDouyinLikes": 690000,
+    "representativeDouyinLikes": 770000,
     "brandCooperations": 3,
-    "artistFollowers3Platforms": 1112000,
+    "artistFollowers3Platforms": 1111000,
     "artistDouyinTotalLikes": 11581000
   },
-  "last_attempt": "2026-12-08T15:34:53+00:00"
+  "last_attempt": "2026-12-09T17:58:58+00:00"
 }
