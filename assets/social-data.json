@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "sources": {
     "douyin": {
       "faxuange_profile": "https://www.douyin.com/user/MS4wLjABAAAAVhSPpqPrGDxdz4eBuLlkAzrORIiS9mZFkaxARju-GvGBBvY5GSBLm1cH4Cwo92-1",
@@ -19,7 +19,7 @@
   "platforms": {
     "douyin": {
       "faxuange": {
-        "followers": 177000,
+        "followers": 176000,
         "engagement": 3858000
       },
       "hejiashu": {
@@ -37,7 +37,7 @@
         "engagement": 3065000
       },
       "jewelrybox": {
-        "followers": 31000,
+        "followers": 30000,
         "engagement": 522000
       }
     },
@@ -80,17 +80,17 @@
       "item02": {
         "url": "https://www.douyin.com/video/7651140292226052590",
         "likes": 271000,
-        "comments": 6472,
+        "comments": 6470,
         "favorites": 13000,
         "shares": 34000,
         "label": "#欧巴"
       },
       "item03": {
         "url": "https://www.douyin.com/note/7670451363546191754",
-        "likes": 1150,
-        "comments": 63,
-        "favorites": 535,
-        "shares": 9,
+        "likes": 1715000,
+        "comments": 19000,
+        "favorites": 66000,
+        "shares": 233000,
         "label": "还能遇见你"
       }
     },
@@ -108,7 +108,7 @@
         "url": "https://weibo.com/8348577978/5326791868944100",
         "likes": 21334,
         "comments": 3087,
-        "reposts": 4655,
+        "reposts": 4654,
         "label": "法嘉现实向背景短片"
       },
       "item03": {
@@ -117,17 +117,17 @@
         "url": "https://weibo.com/8348577978/5330103329363208",
         "likes": 21303,
         "comments": 3153,
-        "reposts": 3587,
+        "reposts": 3586,
         "label": "后来我们有了夏天🍃🧩",
         "status_id": "5330103329363208"
       }
     }
   },
   "summary": {
-    "representativeDouyinLikes": 770000,
+    "representativeDouyinLikes": 2490000,
     "brandCooperations": 3,
-    "artistFollowers3Platforms": 1111000,
+    "artistFollowers3Platforms": 1110000,
     "artistDouyinTotalLikes": 11581000
   },
-  "last_attempt": "2026-12-09T17:58:58+00:00"
+  "last_attempt": "2026-12-10T19:51:07+00:00"
 }
