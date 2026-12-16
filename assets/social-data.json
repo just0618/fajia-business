@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-16",
   "sources": {
     "douyin": {
       "faxuange_profile": "https://www.douyin.com/user/MS4wLjABAAAAVhSPpqPrGDxdz4eBuLlkAzrORIiS9mZFkaxARju-GvGBBvY5GSBLm1cH4Cwo92-1",
@@ -34,7 +34,7 @@
       },
       "hejiashu": {
         "followers": 288000,
-        "engagement": 3067000
+        "engagement": 3068000
       },
       "jewelrybox": {
         "followers": 30000,
@@ -80,17 +80,17 @@
       "item02": {
         "url": "https://www.douyin.com/video/7651140292226052590",
         "likes": 271000,
-        "comments": 6469,
+        "comments": 6468,
         "favorites": 13000,
         "shares": 34000,
         "label": "#欧巴"
       },
       "item03": {
         "url": "https://www.douyin.com/note/7670451363546191754",
-        "likes": 28000,
-        "comments": 1115,
-        "favorites": 7282,
-        "shares": 726,
+        "likes": 2954000,
+        "comments": 10000,
+        "favorites": 106000,
+        "shares": 240000,
         "label": "还能遇见你"
       }
     },
@@ -98,9 +98,9 @@
       "item01": {
         "status_id": "5300746098835869",
         "url": "https://weibo.com/1118449424/5300746098835869",
-        "likes": 11567,
+        "likes": 11569,
         "comments": 1241,
-        "reposts": 2895,
+        "reposts": 2896,
         "label": "喜欢你"
       },
       "item02": {
@@ -124,10 +124,10 @@
     }
   },
   "summary": {
-    "representativeDouyinLikes": 1120000,
+    "representativeDouyinLikes": 3720000,
     "brandCooperations": 3,
     "artistFollowers3Platforms": 1105000,
     "artistDouyinTotalLikes": 11586000
   },
-  "last_attempt": "2026-12-14T20:56:42+00:00"
+  "last_attempt": "2026-12-16T00:25:58+00:00"
 }
