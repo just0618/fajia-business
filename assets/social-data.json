@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "sources": {
     "douyin": {
       "faxuange_profile": "https://www.douyin.com/user/MS4wLjABAAAAVhSPpqPrGDxdz4eBuLlkAzrORIiS9mZFkaxARju-GvGBBvY5GSBLm1cH4Cwo92-1",
@@ -71,10 +71,10 @@
     "douyin": {
       "item01": {
         "url": "https://www.douyin.com/video/7664238615464070510",
-        "likes": 42000,
-        "comments": 250,
-        "favorites": 6001,
-        "shares": 2412,
+        "likes": 500000,
+        "comments": 12000,
+        "favorites": 22000,
+        "shares": 52000,
         "label": "好难教的徒儿"
       },
       "item02": {
@@ -87,10 +87,10 @@
       },
       "item03": {
         "url": "https://www.douyin.com/note/7670451363546191754",
-        "likes": 2954000,
-        "comments": 10000,
-        "favorites": 106000,
-        "shares": 240000,
+        "likes": 17000,
+        "comments": 355,
+        "favorites": 2057,
+        "shares": 1520,
         "label": "还能遇见你"
       }
     },
@@ -98,8 +98,8 @@
       "item01": {
         "status_id": "5300746098835869",
         "url": "https://weibo.com/1118449424/5300746098835869",
-        "likes": 11568,
-        "comments": 1241,
+        "likes": 11564,
+        "comments": 1240,
         "reposts": 2896,
         "label": "喜欢你"
       },
@@ -115,7 +115,7 @@
         "video_fid": "5330100514652254",
         "video_url": "https://video.weibo.com/show?fid=1034:5330100514652254",
         "url": "https://weibo.com/8348577978/5330103329363208",
-        "likes": 21304,
+        "likes": 21303,
         "comments": 3153,
         "reposts": 3583,
         "label": "后来我们有了夏天🍃🧩",
@@ -124,10 +124,10 @@
     }
   },
   "summary": {
-    "representativeDouyinLikes": 3270000,
+    "representativeDouyinLikes": 790000,
     "brandCooperations": 3,
     "artistFollowers3Platforms": 1105000,
     "artistDouyinTotalLikes": 11587000
   },
-  "last_attempt": "2026-12-16T15:27:20+00:00"
+  "last_attempt": "2026-12-17T11:01:01+00:00"
 }
