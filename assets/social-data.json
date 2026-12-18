@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "sources": {
     "douyin": {
       "faxuange_profile": "https://www.douyin.com/user/MS4wLjABAAAAVhSPpqPrGDxdz4eBuLlkAzrORIiS9mZFkaxARju-GvGBBvY5GSBLm1cH4Cwo92-1",
@@ -19,12 +19,12 @@
   "platforms": {
     "douyin": {
       "faxuange": {
-        "followers": 174000,
+        "followers": 173000,
         "engagement": 3860000
       },
       "hejiashu": {
-        "followers": 370000,
-        "engagement": 7727000
+        "followers": 369000,
+        "engagement": 7728000
       }
     },
     "weibo": {
@@ -87,10 +87,10 @@
       },
       "item03": {
         "url": "https://www.douyin.com/note/7670451363546191754",
-        "likes": 17000,
-        "comments": 355,
-        "favorites": 2057,
-        "shares": 1520,
+        "likes": 65000,
+        "comments": 2501,
+        "favorites": 18000,
+        "shares": 52000,
         "label": "还能遇见你"
       }
     },
@@ -100,7 +100,7 @@
         "url": "https://weibo.com/1118449424/5300746098835869",
         "likes": 11564,
         "comments": 1240,
-        "reposts": 2896,
+        "reposts": 2895,
         "label": "喜欢你"
       },
       "item02": {
@@ -108,16 +108,16 @@
         "url": "https://weibo.com/8348577978/5326791868944100",
         "likes": 21335,
         "comments": 3087,
-        "reposts": 4649,
+        "reposts": 4643,
         "label": "法嘉现实向背景短片"
       },
       "item03": {
         "video_fid": "5330100514652254",
         "video_url": "https://video.weibo.com/show?fid=1034:5330100514652254",
         "url": "https://weibo.com/8348577978/5330103329363208",
-        "likes": 21303,
+        "likes": 21304,
         "comments": 3153,
-        "reposts": 3583,
+        "reposts": 3579,
         "label": "后来我们有了夏天🍃🧩",
         "status_id": "5330103329363208"
       }
@@ -126,8 +126,8 @@
   "summary": {
     "representativeDouyinLikes": 790000,
     "brandCooperations": 3,
-    "artistFollowers3Platforms": 1105000,
-    "artistDouyinTotalLikes": 11587000
+    "artistFollowers3Platforms": 1103000,
+    "artistDouyinTotalLikes": 11588000
   },
-  "last_attempt": "2026-12-17T11:01:01+00:00"
+  "last_attempt": "2026-12-18T10:36:29+00:00"
 }
