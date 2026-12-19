@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "sources": {
     "douyin": {
       "faxuange_profile": "https://www.douyin.com/user/MS4wLjABAAAAVhSPpqPrGDxdz4eBuLlkAzrORIiS9mZFkaxARju-GvGBBvY5GSBLm1cH4Cwo92-1",
@@ -29,7 +29,7 @@
     },
     "weibo": {
       "faxuange": {
-        "followers": 199000,
+        "followers": 198000,
         "engagement": 1478000
       },
       "hejiashu": {
@@ -87,10 +87,10 @@
       },
       "item03": {
         "url": "https://www.douyin.com/note/7670451363546191754",
-        "likes": 65000,
-        "comments": 2501,
-        "favorites": 18000,
-        "shares": 52000,
+        "likes": 5739000,
+        "comments": 30000,
+        "favorites": 413000,
+        "shares": 352000,
         "label": "还能遇见你"
       }
     },
@@ -115,9 +115,9 @@
         "video_fid": "5330100514652254",
         "video_url": "https://video.weibo.com/show?fid=1034:5330100514652254",
         "url": "https://weibo.com/8348577978/5330103329363208",
-        "likes": 21304,
+        "likes": 21303,
         "comments": 3153,
-        "reposts": 3579,
+        "reposts": 3578,
         "label": "后来我们有了夏天🍃🧩",
         "status_id": "5330103329363208"
       }
@@ -126,8 +126,8 @@
   "summary": {
     "representativeDouyinLikes": 790000,
     "brandCooperations": 3,
-    "artistFollowers3Platforms": 1103000,
+    "artistFollowers3Platforms": 1102000,
     "artistDouyinTotalLikes": 11588000
   },
-  "last_attempt": "2026-12-18T10:36:29+00:00"
+  "last_attempt": "2026-12-19T10:06:14+00:00"
 }
