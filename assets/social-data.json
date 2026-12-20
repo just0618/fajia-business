@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "sources": {
     "douyin": {
       "faxuange_profile": "https://www.douyin.com/user/MS4wLjABAAAAVhSPpqPrGDxdz4eBuLlkAzrORIiS9mZFkaxARju-GvGBBvY5GSBLm1cH4Cwo92-1",
@@ -19,12 +19,12 @@
   "platforms": {
     "douyin": {
       "faxuange": {
-        "followers": 173000,
+        "followers": 172000,
         "engagement": 3860000
       },
       "hejiashu": {
-        "followers": 369000,
-        "engagement": 7728000
+        "followers": 368000,
+        "engagement": 7729000
       }
     },
     "weibo": {
@@ -100,7 +100,7 @@
         "url": "https://weibo.com/1118449424/5300746098835869",
         "likes": 11564,
         "comments": 1240,
-        "reposts": 2895,
+        "reposts": 2896,
         "label": "喜欢你"
       },
       "item02": {
@@ -108,14 +108,14 @@
         "url": "https://weibo.com/8348577978/5326791868944100",
         "likes": 21335,
         "comments": 3087,
-        "reposts": 4643,
+        "reposts": 4644,
         "label": "法嘉现实向背景短片"
       },
       "item03": {
         "video_fid": "5330100514652254",
         "video_url": "https://video.weibo.com/show?fid=1034:5330100514652254",
         "url": "https://weibo.com/8348577978/5330103329363208",
-        "likes": 21303,
+        "likes": 21305,
         "comments": 3153,
         "reposts": 3578,
         "label": "后来我们有了夏天🍃🧩",
@@ -126,8 +126,8 @@
   "summary": {
     "representativeDouyinLikes": 790000,
     "brandCooperations": 3,
-    "artistFollowers3Platforms": 1102000,
-    "artistDouyinTotalLikes": 11588000
+    "artistFollowers3Platforms": 1100000,
+    "artistDouyinTotalLikes": 11589000
   },
-  "last_attempt": "2026-12-19T10:06:14+00:00"
+  "last_attempt": "2026-12-20T10:11:47+00:00"
 }
