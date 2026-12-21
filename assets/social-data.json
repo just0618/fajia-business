@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "sources": {
     "douyin": {
       "faxuange_profile": "https://www.douyin.com/user/MS4wLjABAAAAVhSPpqPrGDxdz4eBuLlkAzrORIiS9mZFkaxARju-GvGBBvY5GSBLm1cH4Cwo92-1",
@@ -87,10 +87,10 @@
       },
       "item03": {
         "url": "https://www.douyin.com/note/7670451363546191754",
-        "likes": 5739000,
-        "comments": 30000,
-        "favorites": 413000,
-        "shares": 352000,
+        "likes": 26000,
+        "comments": 2016,
+        "favorites": 4503,
+        "shares": 2625,
         "label": "还能遇见你"
       }
     },
@@ -129,5 +129,5 @@
     "artistFollowers3Platforms": 1100000,
     "artistDouyinTotalLikes": 11589000
   },
-  "last_attempt": "2026-12-20T10:11:47+00:00"
+  "last_attempt": "2026-12-21T11:52:24+00:00"
 }
