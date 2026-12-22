@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "sources": {
     "douyin": {
       "faxuange_profile": "https://www.douyin.com/user/MS4wLjABAAAAVhSPpqPrGDxdz4eBuLlkAzrORIiS9mZFkaxARju-GvGBBvY5GSBLm1cH4Cwo92-1",
@@ -24,7 +24,7 @@
       },
       "hejiashu": {
         "followers": 368000,
-        "engagement": 7729000
+        "engagement": 7730000
       }
     },
     "weibo": {
@@ -80,7 +80,7 @@
       "item02": {
         "url": "https://www.douyin.com/video/7651140292226052590",
         "likes": 271000,
-        "comments": 6468,
+        "comments": 6462,
         "favorites": 13000,
         "shares": 34000,
         "label": "#欧巴"
@@ -98,7 +98,7 @@
       "item01": {
         "status_id": "5300746098835869",
         "url": "https://weibo.com/1118449424/5300746098835869",
-        "likes": 11564,
+        "likes": 11562,
         "comments": 1240,
         "reposts": 2896,
         "label": "喜欢你"
@@ -106,8 +106,8 @@
       "item02": {
         "status_id": "5326791868944100",
         "url": "https://weibo.com/8348577978/5326791868944100",
-        "likes": 21335,
-        "comments": 3087,
+        "likes": 21334,
+        "comments": 3088,
         "reposts": 4644,
         "label": "法嘉现实向背景短片"
       },
@@ -115,19 +115,19 @@
         "video_fid": "5330100514652254",
         "video_url": "https://video.weibo.com/show?fid=1034:5330100514652254",
         "url": "https://weibo.com/8348577978/5330103329363208",
-        "likes": 21305,
+        "likes": 21304,
         "comments": 3153,
-        "reposts": 3578,
+        "reposts": 3577,
         "label": "后来我们有了夏天🍃🧩",
         "status_id": "5330103329363208"
       }
     }
   },
   "summary": {
-    "representativeDouyinLikes": 790000,
+    "representativeDouyinLikes": 800000,
     "brandCooperations": 3,
     "artistFollowers3Platforms": 1100000,
-    "artistDouyinTotalLikes": 11589000
+    "artistDouyinTotalLikes": 11590000
   },
-  "last_attempt": "2026-12-21T11:52:24+00:00"
+  "last_attempt": "2026-12-22T11:41:03+00:00"
 }
