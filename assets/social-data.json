@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "sources": {
     "douyin": {
       "faxuange_profile": "https://www.douyin.com/user/MS4wLjABAAAAVhSPpqPrGDxdz4eBuLlkAzrORIiS9mZFkaxARju-GvGBBvY5GSBLm1cH4Cwo92-1",
@@ -19,7 +19,7 @@
   "platforms": {
     "douyin": {
       "faxuange": {
-        "followers": 172000,
+        "followers": 171000,
         "engagement": 3860000
       },
       "hejiashu": {
@@ -87,10 +87,10 @@
       },
       "item03": {
         "url": "https://www.douyin.com/note/7670451363546191754",
-        "likes": 26000,
-        "comments": 2016,
-        "favorites": 4503,
-        "shares": 2625,
+        "likes": 41000,
+        "comments": 1200,
+        "favorites": 7812,
+        "shares": 4044,
         "label": "还能遇见你"
       }
     },
@@ -98,7 +98,7 @@
       "item01": {
         "status_id": "5300746098835869",
         "url": "https://weibo.com/1118449424/5300746098835869",
-        "likes": 11562,
+        "likes": 11559,
         "comments": 1240,
         "reposts": 2896,
         "label": "喜欢你"
@@ -106,18 +106,18 @@
       "item02": {
         "status_id": "5326791868944100",
         "url": "https://weibo.com/8348577978/5326791868944100",
-        "likes": 21334,
+        "likes": 21337,
         "comments": 3088,
-        "reposts": 4644,
+        "reposts": 4643,
         "label": "法嘉现实向背景短片"
       },
       "item03": {
         "video_fid": "5330100514652254",
         "video_url": "https://video.weibo.com/show?fid=1034:5330100514652254",
         "url": "https://weibo.com/8348577978/5330103329363208",
-        "likes": 21304,
+        "likes": 21301,
         "comments": 3153,
-        "reposts": 3577,
+        "reposts": 3576,
         "label": "后来我们有了夏天🍃🧩",
         "status_id": "5330103329363208"
       }
@@ -126,8 +126,8 @@
   "summary": {
     "representativeDouyinLikes": 800000,
     "brandCooperations": 3,
-    "artistFollowers3Platforms": 1100000,
+    "artistFollowers3Platforms": 1099000,
     "artistDouyinTotalLikes": 11590000
   },
-  "last_attempt": "2026-12-22T11:41:03+00:00"
+  "last_attempt": "2026-12-23T11:32:33+00:00"
 }
