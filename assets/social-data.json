@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "sources": {
     "douyin": {
       "faxuange_profile": "https://www.douyin.com/user/MS4wLjABAAAAVhSPpqPrGDxdz4eBuLlkAzrORIiS9mZFkaxARju-GvGBBvY5GSBLm1cH4Cwo92-1",
@@ -34,11 +34,11 @@
       },
       "hejiashu": {
         "followers": 288000,
-        "engagement": 3069000
+        "engagement": 3075000
       },
       "jewelrybox": {
         "followers": 30000,
-        "engagement": 522000
+        "engagement": 524000
       }
     },
     "xhs": {
@@ -80,16 +80,16 @@
       "item02": {
         "url": "https://www.douyin.com/video/7651140292226052590",
         "likes": 271000,
-        "comments": 6462,
+        "comments": 6463,
         "favorites": 13000,
         "shares": 34000,
         "label": "#欧巴"
       },
       "item03": {
         "url": "https://www.douyin.com/note/7670451363546191754",
-        "likes": 129000,
+        "likes": 146000,
         "comments": 15000,
-        "favorites": 7451,
+        "favorites": 9628,
         "shares": 26000,
         "label": "还能遇见你"
       }
@@ -99,8 +99,8 @@
         "status_id": "5300746098835869",
         "url": "https://weibo.com/1118449424/5300746098835869",
         "likes": 11561,
-        "comments": 1240,
-        "reposts": 2898,
+        "comments": 1241,
+        "reposts": 2899,
         "label": "喜欢你"
       },
       "item02": {
@@ -115,7 +115,7 @@
         "video_fid": "5330100514652254",
         "video_url": "https://video.weibo.com/show?fid=1034:5330100514652254",
         "url": "https://weibo.com/8348577978/5330103329363208",
-        "likes": 21299,
+        "likes": 21301,
         "comments": 3153,
         "reposts": 3576,
         "label": "后来我们有了夏天🍃🧩",
@@ -124,10 +124,10 @@
     }
   },
   "summary": {
-    "representativeDouyinLikes": 800000,
+    "representativeDouyinLikes": 920000,
     "brandCooperations": 3,
     "artistFollowers3Platforms": 1098000,
     "artistDouyinTotalLikes": 11591000
   },
-  "last_attempt": "2026-12-25T11:34:12+00:00"
+  "last_attempt": "2026-12-26T11:01:44+00:00"
 }
