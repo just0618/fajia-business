@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "sources": {
     "douyin": {
       "faxuange_profile": "https://www.douyin.com/user/MS4wLjABAAAAVhSPpqPrGDxdz4eBuLlkAzrORIiS9mZFkaxARju-GvGBBvY5GSBLm1cH4Cwo92-1",
@@ -24,7 +24,7 @@
       },
       "hejiashu": {
         "followers": 366000,
-        "engagement": 7733000
+        "engagement": 7734000
       }
     },
     "weibo": {
@@ -80,17 +80,17 @@
       "item02": {
         "url": "https://www.douyin.com/video/7651140292226052590",
         "likes": 271000,
-        "comments": 6463,
+        "comments": 6462,
         "favorites": 13000,
         "shares": 34000,
         "label": "#欧巴"
       },
       "item03": {
         "url": "https://www.douyin.com/note/7670451363546191754",
-        "likes": 39000,
-        "comments": 828,
-        "favorites": 6379,
-        "shares": 17000,
+        "likes": 1567000,
+        "comments": 8806,
+        "favorites": 45000,
+        "shares": 118000,
         "label": "还能遇见你"
       }
     },
@@ -98,7 +98,7 @@
       "item01": {
         "status_id": "5300746098835869",
         "url": "https://weibo.com/1118449424/5300746098835869",
-        "likes": 11566,
+        "likes": 11567,
         "comments": 1240,
         "reposts": 2901,
         "label": "喜欢你"
@@ -106,28 +106,28 @@
       "item02": {
         "status_id": "5326791868944100",
         "url": "https://weibo.com/8348577978/5326791868944100",
-        "likes": 21332,
+        "likes": 21330,
         "comments": 3088,
-        "reposts": 4639,
+        "reposts": 4638,
         "label": "法嘉现实向背景短片"
       },
       "item03": {
         "video_fid": "5330100514652254",
         "video_url": "https://video.weibo.com/show?fid=1034:5330100514652254",
         "url": "https://weibo.com/8348577978/5330103329363208",
-        "likes": 21302,
+        "likes": 21300,
         "comments": 3152,
-        "reposts": 3572,
+        "reposts": 3570,
         "label": "后来我们有了夏天🍃🧩",
         "status_id": "5330103329363208"
       }
     }
   },
   "summary": {
-    "representativeDouyinLikes": 920000,
+    "representativeDouyinLikes": 2340000,
     "brandCooperations": 3,
     "artistFollowers3Platforms": 1096000,
-    "artistDouyinTotalLikes": 11593000
+    "artistDouyinTotalLikes": 11594000
   },
-  "last_attempt": "2026-12-28T13:09:25+00:00"
+  "last_attempt": "2026-12-29T12:35:30+00:00"
 }
