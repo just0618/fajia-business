@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "sources": {
     "douyin": {
       "faxuange_profile": "https://www.douyin.com/user/MS4wLjABAAAAVhSPpqPrGDxdz4eBuLlkAzrORIiS9mZFkaxARju-GvGBBvY5GSBLm1cH4Cwo92-1",
@@ -19,8 +19,8 @@
   "platforms": {
     "douyin": {
       "faxuange": {
-        "followers": 170000,
-        "engagement": 3860000
+        "followers": 169000,
+        "engagement": 3859000
       },
       "hejiashu": {
         "followers": 366000,
@@ -29,12 +29,12 @@
     },
     "weibo": {
       "faxuange": {
-        "followers": 198000,
+        "followers": 197000,
         "engagement": 1482000
       },
       "hejiashu": {
         "followers": 288000,
-        "engagement": 3080000
+        "engagement": 3081000
       },
       "jewelrybox": {
         "followers": 30000,
@@ -87,10 +87,10 @@
       },
       "item03": {
         "url": "https://www.douyin.com/note/7670451363546191754",
-        "likes": 1567000,
-        "comments": 8806,
-        "favorites": 45000,
-        "shares": 118000,
+        "likes": 39000,
+        "comments": 753,
+        "favorites": 5515,
+        "shares": 1696,
         "label": "还能遇见你"
       }
     },
@@ -98,15 +98,15 @@
       "item01": {
         "status_id": "5300746098835869",
         "url": "https://weibo.com/1118449424/5300746098835869",
-        "likes": 11567,
-        "comments": 1240,
-        "reposts": 2900,
+        "likes": 11570,
+        "comments": 1243,
+        "reposts": 2902,
         "label": "喜欢你"
       },
       "item02": {
         "status_id": "5326791868944100",
         "url": "https://weibo.com/8348577978/5326791868944100",
-        "likes": 21329,
+        "likes": 21327,
         "comments": 3088,
         "reposts": 4637,
         "label": "法嘉现实向背景短片"
@@ -115,7 +115,7 @@
         "video_fid": "5330100514652254",
         "video_url": "https://video.weibo.com/show?fid=1034:5330100514652254",
         "url": "https://weibo.com/8348577978/5330103329363208",
-        "likes": 21299,
+        "likes": 21298,
         "comments": 3152,
         "reposts": 3568,
         "label": "后来我们有了夏天🍃🧩",
@@ -126,8 +126,8 @@
   "summary": {
     "representativeDouyinLikes": 2340000,
     "brandCooperations": 3,
-    "artistFollowers3Platforms": 1096000,
-    "artistDouyinTotalLikes": 11594000
+    "artistFollowers3Platforms": 1094000,
+    "artistDouyinTotalLikes": 11593000
   },
-  "last_attempt": "2026-12-30T11:58:06+00:00"
+  "last_attempt": "2026-12-31T12:23:01+00:00"
 }
